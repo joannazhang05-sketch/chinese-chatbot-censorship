@@ -75,6 +75,4 @@ To build the paper, compile `paper/main.tex` with pdfLaTeX and BibTeX.
 - The stored responses are the models' outputs at the time of collection and include refusals and error messages.
 - Coding followed the rule in the paper's Appendix C. A first pass was done with an AI assistant and then checked by the author.
 
-## AI assistance
-
-The collection script, analysis code and figures were developed with assistance from Claude (Anthropic). See the AI Disclosure in the paper for details.
+#

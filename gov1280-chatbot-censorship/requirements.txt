@@ -1,0 +1,6 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+openai   # only needed to re-collect API responses with code/collect_api.py
